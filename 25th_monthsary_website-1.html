@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>25th Monthsary</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0;
+}
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    max-width:420px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+button{
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+button:hover{
+    background:#e63956;
+}
+.hidden{
+    display:none;
+    margin-top:20px;
+}
+h1{margin-top:0;}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>Hi Love 💖</h1>
+<p>This is a special website just for you.</p>
+
+<button onclick="step1()">Click here</button>
+
+<div id="msg1" class="hidden">
+<p>Before we continue... are you smiling right now? 😊</p>
+<button onclick="step2()">Yes I am</button>
+</div>
+
+<div id="msg2" class="hidden">
+<p>Good! Because this message is for the most special girl in my life.</p>
+<button onclick="step3()">Next</button>
+</div>
+
+<div id="msg3" class="hidden">
+<p>For the past <b>25 months</b>, you have made my life happier, brighter, and more meaningful.</p>
+<button onclick="step4()">Next</button>
+</div>
+
+<div id="msg4" class="hidden">
+<p>Thank you for the love, the laughs, and the memories we share.</p>
+<button onclick="final()">One last click</button>
+</div>
+
+<div id="msg5" class="hidden">
+<h2>Happy 25th Monthsary ❤️</h2>
+<p>I’m grateful for you every single day.</p>
+<p>Now message me and tell me your favorite memory of us. 💌</p>
+</div>
+
+</div>
+
+<script>
+function step1(){
+document.getElementById("msg1").style.display="block";
+}
+function step2(){
+document.getElementById("msg2").style.display="block";
+}
+function step3(){
+document.getElementById("msg3").style.display="block";
+}
+function step4(){
+document.getElementById("msg4").style.display="block";
+}
+function final(){
+document.getElementById("msg5").style.display="block";
+}
+</script>
+</body>
+</html>
